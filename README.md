@@ -37,6 +37,7 @@
 | 🔐 **Secure Login System**      | Java                   |
 | 📝 **Registration Form**        | Java • Swing            |
 | 💰 **Billing System**           | C++                     |
+| 🏥 **Medivanta – Hospital Management System** | React, Node.js, Express.js, MySQL |
 
 ---
 
