@@ -38,6 +38,7 @@
 | 📝 **Registration Form**        | Java • Swing            |
 | 💰 **Billing System**           | C++                     |
 | 🏥 **Medivanta – Hospital Management System** | React, Node.js, Express.js, MySQL |
+| 🎓 **Zehnix – AI-Powered Learning Platform** | Next.js, React, TypeScript, Supabase, AI |
 
 ---
 
