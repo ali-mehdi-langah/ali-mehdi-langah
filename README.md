@@ -41,6 +41,7 @@
 | 🏥 **Medivanta – Hospital Management System** | React • Node.js • Express.js • MySQL |
 | 🎓 **Zehnix – AI-Powered Learning Platform** | Next.js • React • TypeScript • Supabase • AI |
 
+
 ### 🏆 Hackathon Experience
 
 **Zehnix – AI-Powered Learning Platform**
@@ -67,7 +68,6 @@ Key features include:
 
 > **Learn → Build → Improve → Repeat**
 
-Continuously learning new technologies, improving my problem-solving skills, and building projects that help me grow as a software engineer.
 
 ---
 
