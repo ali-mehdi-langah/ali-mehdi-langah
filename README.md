@@ -55,6 +55,20 @@ Key features include:
 - Student performance tracking.
 - Early-warning dashboard to help teachers identify students who may need support.
 
+###  Farm Pilot – Agriculture Procurement & Digital Queue System
+
+Collaborated with a team during a hackathon to build a digital platform for agricultural procurement.
+
+**Key Features:**
+- Farmer registration, approval & slot booking.
+- Automatic token generation.
+- Real-time queue management.
+- Crop weighing, quality inspection & grading.
+- Automatic price calculation and payment tracking.
+- Admin dashboard and role-based access control.
+
+**Technologies:** Next.js • JavaScript • Supabase • PostgreSQL
+
 ---
 
 ## 🌱 Currently Learning
